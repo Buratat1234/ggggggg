@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ศูนย์พัฒนาการเรียนรู้เพื่อชุมชนที่ยั่งยืน</title>
+
+  <!-- Google Font: Kanit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons (CDN) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body class="bg-gray-50">
+  <div id="view-landing">
+    <h1 class="text-3xl font-bold p-4">หน้าแรก</h1>
+    <button onclick="navigate('view-entrepreneur')" class="px-4 py-2 bg-blue-500 text-white rounded">เข้าสู่โหมดผู้ประกอบการ</button>
+    <button onclick="navigate('view-customer')" class="px-4 py-2 bg-green-500 text-white rounded">เข้าสู่โหมดลูกค้า</button>
+  </div>
+
+  <div id="view-entrepreneur" class="hidden p-4">
+    <h2 id="ent-header-title" class="text-2xl font-semibold mb-4">แดชบอร์ด</h2>
+    <p>เนื้อหาโหมดผู้ประกอบการ</p>
+    <button onclick="navigate('view-landing')" class="px-4 py-2 bg-gray-300 rounded">กลับ</button>
+  </div>
+
+  <div id="view-customer" class="hidden p-4">
+    <h2 id="cus-header-title" class="text-2xl font-semibold mb-4">แดชบอร์ด</h2>
+    <p>เนื้อหาโหมดลูกค้า</p>
+    <button onclick="navigate('view-landing')" class="px-4 py-2 bg-gray-300 rounded">กลับ</button>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js" defer></script>
+</body>
+</html>
